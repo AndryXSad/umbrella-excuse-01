@@ -21,7 +21,7 @@ CANDIDATES = [
 ]
 
 CONCRETE = ("closet", "meeting", "checkout", "puddle", "drizzle", "gust")
-TURNS = ("resigned", "overtime", "expected", "frankly", "defense")
+TURNS = ("resigned", "overtime", "unpaid", "expected", "frankly", "defense")
 PUNCH_ENDINGS = ("kite.", "hero.", "favor.", "ribs.")
 
 
